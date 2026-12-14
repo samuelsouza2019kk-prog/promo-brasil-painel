@@ -1,0 +1,33 @@
+{
+  "whatsappConectado": true,
+  "filaHoje": 62,
+  "postadosHoje": {
+    "whatsapp": 3,
+    "telegram": 28,
+    "instagram": 1
+  },
+  "ultimaRodada": "WhatsApp 15:05 (segurada aguardando decisão)",
+  "proximosHorarios": {
+    "whatsapp": [
+      "09:05",
+      "12:05",
+      "15:05"
+    ],
+    "telegram": [
+      "18:00",
+      "21:00"
+    ],
+    "instagram": "12:00",
+    "busca": "03:00"
+  },
+  "historico": [
+    {
+      "data": "2026-12-14",
+      "whatsapp": 3,
+      "telegram": 28,
+      "instagram": 1
+    }
+  ],
+  "mensagem": "Status inicial publicado na implantação do app.",
+  "atualizadoEm": "2026-12-14T16:15:00-03:00"
+}

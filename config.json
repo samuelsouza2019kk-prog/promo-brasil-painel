@@ -1,0 +1,86 @@
+{
+  "geral": {
+    "pausarTudo": false,
+    "silencioAtivo": false,
+    "silencioInicio": "23:00",
+    "silencioFim": "07:00",
+    "notificacoes": true
+  },
+  "whatsapp": {
+    "ativo": true,
+    "horarios": [
+      "09:05",
+      "12:05",
+      "15:05"
+    ],
+    "quantidade": 10,
+    "pausaMinSeg": 20,
+    "pausaMaxSeg": 60,
+    "diasSemana": {
+      "seg": true,
+      "ter": true,
+      "qua": true,
+      "qui": true,
+      "sex": true,
+      "sab": true,
+      "dom": true
+    },
+    "limiteDiario": 30
+  },
+  "telegram": {
+    "ativo": true,
+    "horarios": [
+      "09:00",
+      "12:00",
+      "15:00",
+      "18:00",
+      "21:00"
+    ],
+    "quantidade": 10,
+    "minimoPorRodada": 5,
+    "diasSemana": {
+      "seg": true,
+      "ter": true,
+      "qua": true,
+      "qui": true,
+      "sex": true,
+      "sab": true,
+      "dom": true
+    },
+    "limiteDiario": 50
+  },
+  "instagram": {
+    "ativo": true,
+    "horario": "12:00",
+    "diasSemana": {
+      "seg": true,
+      "ter": true,
+      "qua": true,
+      "qui": true,
+      "sex": true,
+      "sab": true,
+      "dom": true
+    },
+    "limiteDiario": 1,
+    "produtoManual": ""
+  },
+  "busca": {
+    "horario": "03:00",
+    "tamanhoFila": 70,
+    "descontoMinimo": 30,
+    "sazonalidadeAutomatica": true,
+    "repetirProdutoAposDias": 7,
+    "segmentos": {
+      "casa": true,
+      "eletronicos": true,
+      "informatica": true,
+      "autoMoto": true,
+      "moda": true,
+      "beleza": true,
+      "esporte": true,
+      "brinquedos": true,
+      "joias": true
+    }
+  },
+  "testeSolicitadoEm": null
+}
