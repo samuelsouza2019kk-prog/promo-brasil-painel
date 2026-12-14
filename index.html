@@ -274,7 +274,7 @@
     font-weight: 800; margin-bottom: 16px; display: flex; gap: 10px; align-items: center; font-size: 15px;
   }
 
-  /* tela de chave */
+  /* tela do código */
   .setup { max-width: 560px; margin: 22px auto 0; }
   .setup .card { padding: 24px 20px; }
   .setup h2 { font-size: 22px; font-weight: 900; margin: 0 0 6px; }
@@ -287,7 +287,10 @@
     font-weight: 900; display: grid; place-items: center; font-size: 14px; margin-top: 1px;
   }
   .steps code { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 13px; word-break: break-all; }
-  .token-in { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .code-in { text-align: center; font-size: 34px; font-weight: 900; letter-spacing: .35em;
+    padding-left: calc(14px + .35em); min-height: 66px;
+    font-family: "Archivo Narrow", "Archivo", sans-serif; }
+  .setup .skip { margin-top: 10px; }
 
   /* barra de salvar */
   .savebar {
@@ -356,26 +359,23 @@
   </div>
 </header>
 
-<!-- ============ TELA DE CONFIGURAÇÃO DA CHAVE ============ -->
+<!-- ============ TELA DO CÓDIGO ============ -->
 <section id="setupScreen" class="wrap setup hidden">
   <div class="card">
-    <h2>Conectar o painel</h2>
-    <p>Este painel guarda as configurações no seu repositório privado do GitHub
-       (<b>promo-brasil-operacao</b>). Para ele ler e salvar, cole abaixo a sua chave de acesso.
-       Ela fica guardada <b>só neste aparelho</b> — ninguém mais vê.</p>
-    <ol class="steps">
-      <li><span>No GitHub, abra <b>Settings → Developer settings → Fine-grained tokens</b> e toque em <b>Generate new token</b>.</span></li>
-      <li><span>Em <b>Repository access</b>, escolha <b>Only select repositories</b> e selecione só <code>promo-brasil-operacao</code>.</span></li>
-      <li><span>Em <b>Permissions → Repository permissions</b>, deixe <b>Contents</b> como <b>Read and write</b>. O resto fica como está.</span></li>
-      <li><span>Gere a chave, copie e cole aqui embaixo.</span></li>
-    </ol>
-    <label class="field-label" for="tokenInput">Chave de acesso do GitHub</label>
-    <input class="text-in token-in" id="tokenInput" type="password" autocomplete="off"
-           autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="github_pat_…" />
+    <h2>Digite seu código</h2>
+    <p>Para alterar a operação por aqui, digite o seu <b>código de 6 dígitos</b>.
+       Ele fica guardado <b>só neste celular</b> e o painel não pede de novo.
+       Sem o código você consegue ver o status, mas não enviar alterações.</p>
+    <label class="field-label" for="codeInput">Código de 6 dígitos</label>
+    <input class="text-in code-in" id="codeInput" type="text" inputmode="numeric"
+           pattern="[0-9]*" maxlength="6" autocomplete="off"
+           autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="••••••" />
     <div class="notice err hidden" id="setupError" style="margin-top:14px"></div>
-    <button class="btn primary block" id="connectBtn" style="margin-top:16px">Conectar e abrir o painel</button>
-    <p class="hint">Sem a chave o painel não mostra nem altera nada — o repositório é privado.
-       Você pode trocar ou remover a chave depois, na seção Ajuda.</p>
+    <button class="btn primary block" id="connectBtn" style="margin-top:16px">Entrar no painel</button>
+    <button class="btn ghost block skip" id="skipBtn">Ver o status sem código</button>
+    <p class="hint">Depois de entrar, coloque o ícone na tela inicial (seção Ajuda):
+       o painel abre direto, em tela cheia, sem passar por outro aplicativo.
+       Você altera aqui e o robô faz todo o restante.</p>
   </div>
 </section>
 
@@ -385,10 +385,11 @@
     <span>Tudo pausado — nenhuma rodada vai sair até você desligar o “Pausar tudo” em Geral e salvar.</span>
   </div>
   <div class="notice err hidden" id="loadError"></div>
+  <div class="notice info hidden" id="localNotice"></div>
   <div class="notice info" id="howItApplies">
     <span><b>Quantidade, ligar/desligar, dias e limites</b> valem já na próxima rodada.
     <b>Mudança de horário e oferta de teste</b> entram na sincronização seguinte (em até 2 horas).
-    É só salvar aqui — não precisa avisar ninguém.</span>
+    É só tocar em <b>Salvar alterações</b> — o robô faz todo o restante.</span>
   </div>
 
   <section class="card" id="status">
@@ -411,7 +412,7 @@
   </div>
 
   <details class="help" id="ajuda">
-    <summary>Ajuda — instalar no celular e chave de acesso</summary>
+    <summary>Ajuda — instalar no celular e seu código</summary>
     <div class="help-body">
       <h3>Colocar o ícone na tela inicial (Android)</h3>
       <ul>
@@ -427,12 +428,13 @@
         <li><b>Horários das rodadas e oferta de teste:</b> a sincronização aplica em até 2 horas.</li>
         <li><b>Status e histórico:</b> atualizados a cada sincronização (a cada 2 horas).</li>
       </ul>
-      <h3>Chave de acesso</h3>
-      <p>A chave do GitHub fica guardada só neste aparelho. Se trocar de celular ou a chave vencer,
-         gere outra no GitHub (Settings → Developer settings → Fine-grained tokens, só o repositório
-         <b>promo-brasil-operacao</b>, permissão Contents leitura/escrita) e cole aqui de novo.</p>
-      <button class="btn ghost" id="changeTokenBtn">Trocar a chave</button>
-      <button class="btn danger-ghost" id="removeTokenBtn">Remover a chave deste aparelho</button>
+      <h3>Seu código de 6 dígitos</h3>
+      <p>Você digita o código uma única vez e ele fica guardado só neste celular —
+         é ele que autoriza o robô a aplicar as suas alterações. Se trocar de celular,
+         digite o mesmo código no aparelho novo. Sem o código, dá para ver o status,
+         mas não enviar alterações.</p>
+      <button class="btn ghost" id="changeCodeBtn">Trocar o código</button>
+      <button class="btn danger-ghost" id="removeCodeBtn">Remover o código deste celular</button>
     </div>
   </details>
 
@@ -449,11 +451,11 @@
 <script>
 "use strict";
 /* ================== constantes ================== */
-var REPO = "samuelsouza2019kk-prog/promo-brasil-operacao";
-var API = "https://api.github.com/repos/" + REPO + "/contents/";
-var CONFIG_PATH = "painel/config.json";
-var STATUS_PATH = "painel/status.json";
-var TOKEN_KEY = "promo-brasil-painel:github-token";
+var CONFIG_URL = "https://raw.githubusercontent.com/samuelsouza2019kk-prog/promo-brasil-painel/main/config.json";
+var STATUS_URL = "https://raw.githubusercontent.com/samuelsouza2019kk-prog/promo-brasil-painel/main/status.json";
+var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScNtU-SSFFmQVd6Y5oI34YGvcEQudhuY8xmD4MyFcgjwl676A/formResponse";
+var CODE_KEY = "promo-brasil-painel:codigo";
+var SAVED_KEY = "promo-brasil-painel:config-enviada";
 
 var DIAS = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"];
 var SEGMENTOS = [
@@ -485,10 +487,19 @@ function padrao() {
 }
 
 var cfg = padrao();          // configurações em edição
-var cfgSalvo = "";           // JSON da última versão salva/carregada
-var configSha = null;        // sha do config.json no GitHub (null = ainda não existe)
-var token = "";
-try { token = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { token = ""; }
+var cfgSalvo = "";           // JSON da última versão carregada/enviada
+var painelCarregado = false;
+var codigo = "";
+try { codigo = localStorage.getItem(CODE_KEY) || ""; } catch (e) { codigo = ""; }
+
+/* cópia local do que já foi enviado, para a tela refletir o envio
+   enquanto a sincronização não publica a configuração nova */
+function lerCopiaLocal() {
+  try {
+    var j = JSON.parse(localStorage.getItem(SAVED_KEY) || "null");
+    return j && j.cfg ? j : null;
+  } catch (e) { return null; }
+}
 
 function $(id) { return document.getElementById(id); }
 function esc(s) {
@@ -498,7 +509,7 @@ function esc(s) {
 }
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
 
-/* mescla o que veio do GitHub sobre os padrões (campo faltando = padrão) */
+/* mescla o que foi publicado sobre os padrões (campo faltando = padrão) */
 function mesclar(base, vindo) {
   if (!vindo || typeof vindo !== "object") return base;
   Object.keys(base).forEach(function (k) {
@@ -513,68 +524,32 @@ function mesclar(base, vindo) {
   return base;
 }
 
-/* ================== GitHub ================== */
-function b64encodeUtf8(str) {
-  var bytes = new TextEncoder().encode(str);
-  var bin = "";
-  bytes.forEach(function (b) { bin += String.fromCharCode(b); });
-  return btoa(bin);
-}
-function b64decodeUtf8(b64) {
-  var bin = atob(String(b64).replace(/\s/g, ""));
-  var bytes = new Uint8Array(bin.length);
-  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  return new TextDecoder().decode(bytes);
-}
-
-function erroAmigavel(status, contexto) {
-  if (status === 401) return "Chave inválida ou vencida. Gere uma nova no GitHub e cole de novo (seção Ajuda → Trocar a chave).";
-  if (status === 403) return "A chave não tem permissão para este repositório. Confira se ela inclui o promo-brasil-operacao com Contents em leitura/escrita.";
-  if (status === 404 && contexto === "status") return null;
-  if (status === 404) return "Não encontrei o repositório. Confira se a chave foi gerada para o promo-brasil-operacao.";
-  if (status === 409 || status === 422) return "As configurações mudaram por outro caminho enquanto você editava. Toque em Atualizar e tente salvar de novo.";
-  return "O GitHub respondeu com erro (" + status + "). Tente de novo em instantes.";
-}
-
-function ghFetch(path, opts) {
-  opts = opts || {};
-  var headers = {
-    "Accept": "application/vnd.github+json",
-    "Authorization": "Bearer " + token,
-    "X-GitHub-Api-Version": "2022-11-28"
-  };
-  if (opts.body) headers["Content-Type"] = "application/json";
-  return fetch(API + path, { method: opts.method || "GET", headers: headers, body: opts.body })
-    .catch(function () { throw new Error("Sem internet ou o GitHub não respondeu. Confira a conexão e tente de novo."); });
-}
-
-/* lê um JSON do repo; devolve {dados, sha} ou null se o arquivo não existe */
-function lerJson(path) {
-  return ghFetch(path).then(function (res) {
-    if (res.status === 404) return null;
-    if (!res.ok) throw new Error(erroAmigavel(res.status, path === STATUS_PATH ? "status" : "config"));
-    return res.json().then(function (j) {
-      return { dados: JSON.parse(b64decodeUtf8(j.content)), sha: j.sha };
-    });
+/* ================== leitura e envio ================== */
+/* leitura pública, sem autenticação; ?t= evita cache velho */
+function lerJsonPublico(url) {
+  return fetch(url + "?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
   });
 }
 
-/* grava o config.json; em conflito (409) relê o sha e tenta mais uma vez */
-function gravarConfig(tentativa) {
-  var corpo = { message: "Painel PROMO BRASIL: atualizar configurações",
-                content: b64encodeUtf8(JSON.stringify(cfg, null, 2) + "\n") };
-  if (configSha) corpo.sha = configSha;
-  return ghFetch(CONFIG_PATH, { method: "PUT", body: JSON.stringify(corpo) }).then(function (res) {
-    if (res.status === 409 && !tentativa) {
-      return lerJson(CONFIG_PATH).then(function (atual) {
-        configSha = atual ? atual.sha : null;
-        return gravarConfig(true);
-      });
-    }
-    if (!res.ok) throw new Error(erroAmigavel(res.status, "config"));
-    return res.json().then(function (j) {
-      configSha = j.content && j.content.sha ? j.content.sha : configSha;
-    });
+/* envia as configurações completas; no-cors não deixa ler a resposta,
+   então o sucesso aqui é "saiu do celular" — o robô confirma aplicando */
+function enviarConfig() {
+  if (!codigo) return Promise.reject(new Error("sem-codigo"));
+  var corpo = new URLSearchParams();
+  corpo.set("entry.803357883", codigo);
+  corpo.set("entry.1011819779", JSON.stringify(cfg));
+  return fetch(FORM_URL, {
+    method: "POST", mode: "no-cors",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: corpo.toString()
+  }).catch(function () {
+    throw new Error("Sem internet — as alterações não foram enviadas. Confira a conexão e tente de novo.");
+  }).then(function () {
+    try {
+      localStorage.setItem(SAVED_KEY, JSON.stringify({ enviadoEm: new Date().toISOString(), cfg: cfg }));
+    } catch (e) {}
   });
 }
 
@@ -808,14 +783,18 @@ document.addEventListener("click", function (ev) {
 });
 
 function salvar() {
+  if (!codigo) {
+    mostrarSetup("Digite seu código de 6 dígitos para enviar as alterações.");
+    return;
+  }
   var btn = $("saveBtn");
   btn.disabled = true;
-  btn.innerHTML = '<span class="spin"></span> Salvando…';
-  atualizarSavebar("Salvando no GitHub…");
-  return gravarConfig(false).then(function () {
+  btn.innerHTML = '<span class="spin"></span> Enviando…';
+  atualizarSavebar("Enviando suas alterações…");
+  return enviarConfig().then(function () {
     cfgSalvo = JSON.stringify(cfg);
     btn.textContent = "Salvar alterações";
-    atualizarSavebar("Salvo! Quantidade e ligar/desligar valem da próxima rodada; horários entram em até 2h.", "ok");
+    atualizarSavebar("Alterações enviadas — o robô aplica na próxima rodada/sincronização.", "ok");
   }).catch(function (e) {
     btn.textContent = "Salvar alterações";
     atualizarSavebar(e.message, "err");
@@ -825,14 +804,21 @@ function salvar() {
 $("saveBtn").addEventListener("click", salvar);
 
 function pedirTeste() {
+  if (!codigo) {
+    mostrarSetup("Digite seu código de 6 dígitos para pedir a oferta de teste.");
+    return;
+  }
   var btn = $("testBtn");
+  var anterior = cfg.testeSolicitadoEm;
   btn.disabled = true;
   btn.innerHTML = '<span class="spin"></span> Pedindo teste…';
   cfg.testeSolicitadoEm = new Date().toISOString();
-  gravarConfig(false).then(function () {
+  enviarConfig().then(function () {
     cfgSalvo = JSON.stringify(cfg);
-    renderWhatsapp(); atualizarSavebar("Teste pedido! Sai na sincronização seguinte (até 2h).", "ok");
+    renderWhatsapp();
+    atualizarSavebar("Teste enviado — o robô manda a oferta na sincronização seguinte (até 2h).", "ok");
   }).catch(function (e) {
+    cfg.testeSolicitadoEm = anterior;
     btn.disabled = false; btn.textContent = "Enviar oferta de teste no grupo";
     atualizarSavebar(e.message, "err");
   });
@@ -954,36 +940,61 @@ function mostrarErroCarga(msg) {
   el.innerHTML = "<span>" + esc(msg) + "</span>";
   el.classList.remove("hidden");
 }
+function semTeste(o) {
+  var c = clone(o);
+  delete c.testeSolicitadoEm;
+  return JSON.stringify(c);
+}
 function carregar() {
   $("loadError").classList.add("hidden");
+  $("localNotice").classList.add("hidden");
   var btn = $("refreshBtn");
   btn.disabled = true; btn.textContent = "Atualizando…";
-  return Promise.all([lerJson(CONFIG_PATH), lerJson(STATUS_PATH).catch(function () { return null; })])
-    .then(function (res) {
-      var conf = res[0], stat = res[1];
-      if (conf) {
-        cfg = mesclar(padrao(), conf.dados);
-        configSha = conf.sha;
+  var copia = lerCopiaLocal();
+  return Promise.all([
+    lerJsonPublico(CONFIG_URL)
+      .then(function (d) { return { dados: d }; })
+      .catch(function (e) { return { erro: e }; }),
+    lerJsonPublico(STATUS_URL)
+      .then(function (d) { return { dados: d }; })
+      .catch(function () { return { dados: null }; })
+  ]).then(function (res) {
+    var conf = res[0], stat = res[1];
+    painelCarregado = true;
+    if (conf.dados) {
+      var publicado = mesclar(padrao(), conf.dados);
+      var enviado = copia ? mesclar(padrao(), clone(copia.cfg)) : null;
+      if (enviado && semTeste(enviado) !== semTeste(publicado)) {
+        /* o que ele acabou de enviar ainda não foi publicado: mostra o envio */
+        cfg = enviado;
+        var aviso = $("localNotice");
+        aviso.innerHTML = "<span><b>Suas últimas alterações já foram enviadas</b> e estão mostradas aqui. " +
+          "O robô aplica na próxima rodada/sincronização.</span>";
+        aviso.classList.remove("hidden");
       } else {
-        cfg = padrao(); configSha = null;
-        mostrarErroCarga("Ainda não existe configuração salva no GitHub — mostrando os padrões atuais da operação. Toque em Salvar alterações para criar o arquivo.");
+        cfg = publicado;
+        if (copia) { try { localStorage.removeItem(SAVED_KEY); } catch (e) {} }
       }
-      cfgSalvo = JSON.stringify(cfg);
-      renderTudo();
-      renderStatus(stat ? stat.dados : null);
-    })
-    .catch(function (e) {
-      renderTudo();
-      renderStatus(null);
-      mostrarErroCarga(e.message);
+    } else if (copia) {
+      cfg = mesclar(padrao(), clone(copia.cfg));
+      mostrarErroCarga("Não consegui ler as configurações agora — mostrando as últimas que você enviou deste celular.");
+    } else {
+      cfg = padrao();
+      mostrarErroCarga("Não consegui ler as configurações agora — mostrando os padrões atuais da operação. Confira a internet e toque em Atualizar.");
+    }
+    cfgSalvo = JSON.stringify(cfg);
+    renderTudo();
+    renderStatus(stat.dados || null);
+    if (!stat.dados && conf.erro) {
       $("connBox").className = "conn off";
       $("connLbl").textContent = "Sem conexão";
-    })
-    .then(function () { btn.disabled = false; btn.textContent = "Atualizar"; });
+      $("connAgo").textContent = "";
+    }
+  }).then(function () { btn.disabled = false; btn.textContent = "Atualizar"; });
 }
 $("refreshBtn").addEventListener("click", carregar);
 
-/* ================== chave / telas ================== */
+/* ================== código / telas ================== */
 function mostrarPainel() {
   $("setupScreen").classList.add("hidden");
   $("panelScreen").classList.remove("hidden");
@@ -996,44 +1007,48 @@ function mostrarSetup(mensagemErro) {
   $("tabs").classList.add("hidden");
   $("setupScreen").classList.remove("hidden");
   $("connBox").className = "conn";
-  $("connLbl").textContent = "Aguardando chave";
+  $("connLbl").textContent = "Aguardando código";
   $("connAgo").textContent = "";
   var err = $("setupError");
   if (mensagemErro) { err.textContent = mensagemErro; err.classList.remove("hidden"); }
   else err.classList.add("hidden");
 }
 $("connectBtn").addEventListener("click", function () {
-  var valor = $("tokenInput").value.trim();
-  if (!valor) { mostrarSetup("Cole a chave de acesso para continuar."); return; }
-  token = valor;
-  var btn = $("connectBtn");
-  btn.disabled = true;
-  btn.innerHTML = '<span class="spin"></span> Conferindo a chave…';
-  lerJson(CONFIG_PATH).then(function () {
-    try { localStorage.setItem(TOKEN_KEY, token); } catch (e) {}
-    $("tokenInput").value = "";
-    mostrarPainel();
-    return carregar();
-  }).catch(function (e) {
-    token = "";
-    mostrarSetup(e.message);
-  }).then(function () {
-    btn.disabled = false;
-    btn.textContent = "Conectar e abrir o painel";
-  });
+  var valor = $("codeInput").value.replace(/\D/g, "");
+  if (!/^\d{6}$/.test(valor)) {
+    mostrarSetup("Digite os 6 dígitos do seu código para continuar.");
+    $("codeInput").focus();
+    return;
+  }
+  codigo = valor;
+  try { localStorage.setItem(CODE_KEY, codigo); } catch (e) {}
+  $("codeInput").value = "";
+  mostrarPainel();
+  if (painelCarregado) {
+    atualizarSavebar("Código guardado neste celular. Toque em Salvar alterações para enviar.", "ok");
+  } else {
+    carregar();
+  }
 });
-$("tokenInput").addEventListener("keydown", function (ev) {
+$("codeInput").addEventListener("input", function (ev) {
+  ev.target.value = ev.target.value.replace(/\D/g, "").slice(0, 6);
+});
+$("codeInput").addEventListener("keydown", function (ev) {
   if (ev.key === "Enter") $("connectBtn").click();
 });
-$("changeTokenBtn").addEventListener("click", function () {
+$("skipBtn").addEventListener("click", function () {
+  mostrarPainel();
+  if (!painelCarregado) carregar();
+});
+$("changeCodeBtn").addEventListener("click", function () {
   mostrarSetup();
-  $("tokenInput").focus();
+  $("codeInput").focus();
   window.scrollTo(0, 0);
 });
-$("removeTokenBtn").addEventListener("click", function () {
-  token = "";
-  try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
-  mostrarSetup("Chave removida deste aparelho. Cole uma chave para abrir o painel de novo.");
+$("removeCodeBtn").addEventListener("click", function () {
+  codigo = "";
+  try { localStorage.removeItem(CODE_KEY); } catch (e) {}
+  mostrarSetup("Código removido deste celular. Digite o código de novo para enviar alterações, ou veja o status sem código.");
   window.scrollTo(0, 0);
 });
 
@@ -1070,7 +1085,7 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(function () { /* hosting sem suporte: segue sem */ });
 }
 
-if (token) {
+if (codigo) {
   mostrarPainel();
   carregar();
 } else {

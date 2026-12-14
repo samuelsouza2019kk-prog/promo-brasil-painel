@@ -1,7 +1,8 @@
 // Service worker do Painel PROMO BRASIL — guarda a casca do app para
 // abrir rápido e funcionar a tela mesmo com internet fraca. Os dados
-// (configuração e status) sempre vêm da API do GitHub, nunca do cache.
-var CACHE = "promo-brasil-painel-v1";
+// (configuração e status) e o envio das alterações nunca passam pelo
+// cache: leitura e envio são sempre ao vivo.
+var CACHE = "promo-brasil-painel-v2";
 var SHELL = ["../", "../index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (event) {
@@ -22,7 +23,8 @@ self.addEventListener("activate", function (event) {
 
 self.addEventListener("fetch", function (event) {
   var url = new URL(event.request.url);
-  if (url.hostname === "api.github.com") return; // dados sempre ao vivo
+  // dados e envio sempre ao vivo, nunca em cache
+  if (url.hostname === "raw.githubusercontent.com" || url.hostname === "docs.google.com") return;
   if (event.request.mode === "navigate") {
     event.respondWith(
       fetch(event.request).catch(function () { return caches.match("../index.html"); })
