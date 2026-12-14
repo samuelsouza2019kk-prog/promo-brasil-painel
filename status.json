@@ -3,10 +3,10 @@
   "filaHoje": 62,
   "postadosHoje": {
     "whatsapp": 3,
-    "telegram": 28,
+    "telegram": 38,
     "instagram": 1
   },
-  "ultimaRodada": "WhatsApp 15:05 (2 enviadas, 18 seguradas aguardando decisão)",
+  "ultimaRodada": "Telegram 18:00; WhatsApp 15:05 (2 enviadas, 18 seguradas aguardando decisão)",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -59,10 +59,10 @@
     {
       "data": "2026-12-14",
       "whatsapp": 3,
-      "telegram": 28,
+      "telegram": 38,
       "instagram": 1
     }
   ],
   "mensagem": "Rodada WhatsApp das 15:05 segurada: 2 enviadas e 18 aguardando sua decisão.",
-  "atualizadoEm": "2026-12-14T18:29:50-03:00"
+  "atualizadoEm": "2026-12-14T20:29:22-03:00"
 }
