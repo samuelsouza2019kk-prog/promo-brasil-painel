@@ -6,7 +6,7 @@
     "telegram": 28,
     "instagram": 1
   },
-  "ultimaRodada": "WhatsApp 15:05 (segurada aguardando decisão)",
+  "ultimaRodada": "WhatsApp 15:05 (2 enviadas, 18 seguradas aguardando decisão)",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -14,7 +14,6 @@
       "15:05"
     ],
     "telegram": [
-      "18:00",
       "21:00"
     ],
     "instagram": "12:00",
@@ -22,12 +21,48 @@
   },
   "historico": [
     {
+      "data": "2026-12-08",
+      "whatsapp": 0,
+      "telegram": 50,
+      "instagram": 4
+    },
+    {
+      "data": "2026-12-09",
+      "whatsapp": 0,
+      "telegram": 54,
+      "instagram": 1
+    },
+    {
+      "data": "2026-12-10",
+      "whatsapp": 21,
+      "telegram": 49,
+      "instagram": 1
+    },
+    {
+      "data": "2026-12-11",
+      "whatsapp": 60,
+      "telegram": 50,
+      "instagram": 1
+    },
+    {
+      "data": "2026-12-12",
+      "whatsapp": 60,
+      "telegram": 50,
+      "instagram": 1
+    },
+    {
+      "data": "2026-12-13",
+      "whatsapp": 48,
+      "telegram": 41,
+      "instagram": 1
+    },
+    {
       "data": "2026-12-14",
       "whatsapp": 3,
       "telegram": 28,
       "instagram": 1
     }
   ],
-  "mensagem": "Status inicial publicado na implantação do app.",
-  "atualizadoEm": "2026-12-14T16:15:00-03:00"
+  "mensagem": "Rodada WhatsApp das 15:05 segurada: 2 enviadas e 18 aguardando sua decisão.",
+  "atualizadoEm": "2026-12-14T18:29:50-03:00"
 }
