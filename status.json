@@ -2,11 +2,11 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 9,
-    "telegram": 10,
+    "whatsapp": 19,
+    "telegram": 19,
     "instagram": 1
   },
-  "ultimaRodada": "WhatsApp 12:05 (15/12, em andamento: 0 enviadas nesta rodada, 4 falharam, 6 aguardando); Telegram 09:00 (15/12, 10 postadas); Instagram 12:00 (15/12, 1 reel)",
+  "ultimaRodada": "WhatsApp 12:05 (15/12, 10 enviadas, rodada completa apos recuperacao); Telegram 09:00 e 12:00 (15/12, 19 postadas hoje); Instagram 12:00 (15/12, 1 reel)",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -62,11 +62,11 @@
     },
     {
       "data": "2026-12-15",
-      "whatsapp": 9,
-      "telegram": 10,
+      "whatsapp": 19,
+      "telegram": 19,
       "instagram": 1
     }
   ],
-  "mensagem": "Atenção: rodada WhatsApp das 12:05 com falhas de envio (fetch failed) — 4 falharam e 6 aguardam na fila de envio, robô conectado. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-15T12:30:14-03:00"
+  "mensagem": "Operacao normal: robo WhatsApp conectado e rodada das 12:05 completa (10 enviadas). As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-15T14:30:10-03:00"
 }
