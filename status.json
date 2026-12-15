@@ -2,11 +2,11 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 0,
-    "telegram": 0,
+    "whatsapp": 9,
+    "telegram": 10,
     "instagram": 0
   },
-  "ultimaRodada": "Telegram 21:00 (14/12); WhatsApp 15:05 (14/12, 2 enviadas, 18 seguradas aguardando decisão)",
+  "ultimaRodada": "WhatsApp 09:05 (15/12, 9 enviadas, 1 falhou); Telegram 09:00 (15/12, 10 postadas)",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -56,17 +56,17 @@
     },
     {
       "data": "2026-12-14",
-      "whatsapp": 37,
+      "whatsapp": 36,
       "telegram": 48,
       "instagram": 1
     },
     {
       "data": "2026-12-15",
-      "whatsapp": 0,
-      "telegram": 0,
+      "whatsapp": 9,
+      "telegram": 10,
       "instagram": 0
     }
   ],
-  "mensagem": "Fila de hoje pronta com 70 produtos. Rodada WhatsApp das 15:05 de 14/12 segue segurada: 2 enviadas e 18 aguardando sua decisão.",
-  "atualizadoEm": "2026-12-15T08:29:51-03:00"
+  "mensagem": "Operação normal. Rodada WhatsApp das 09:05: 9 enviadas e 1 falhou. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-15T10:30:01-03:00"
 }
