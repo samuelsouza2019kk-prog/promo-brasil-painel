@@ -1,12 +1,12 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 70,
+  "filaHoje": 0,
   "postadosHoje": {
-    "whatsapp": 29,
-    "telegram": 48,
-    "instagram": 1
+    "whatsapp": 0,
+    "telegram": 0,
+    "instagram": 0
   },
-  "ultimaRodada": "WhatsApp 15:05 (15/12, 10 de 10 enviadas); Telegram 21:00 (15/12, 48 postadas hoje no registro); Instagram 12:00 (15/12, 1 reel)",
+  "ultimaRodada": "WhatsApp 15:05 (15/12, 10 de 10 enviadas); Telegram 21:00 (15/12, 48 postadas no dia); Instagram 12:00 (15/12, 1 reel). Busca de hoje as 03:00 monta a fila de 16/12.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -24,12 +24,6 @@
     "busca": "03:00"
   },
   "historico": [
-    {
-      "data": "2026-12-09",
-      "whatsapp": 0,
-      "telegram": 54,
-      "instagram": 1
-    },
     {
       "data": "2026-12-10",
       "whatsapp": 21,
@@ -65,8 +59,14 @@
       "whatsapp": 29,
       "telegram": 48,
       "instagram": 1
+    },
+    {
+      "data": "2026-12-16",
+      "whatsapp": 0,
+      "telegram": 0,
+      "instagram": 0
     }
   ],
-  "mensagem": "Operacao normal. Robo do WhatsApp conectado agora (reconectou as 22:28, apos quedas frequentes a noite). As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-15T22:29:43-03:00"
+  "mensagem": "Operacao normal. Robo do WhatsApp conectado agora (reconectou a 00:28, apos quedas frequentes a noite). A fila de hoje sera montada na busca das 03:00. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-16T00:30:04-03:00"
 }
