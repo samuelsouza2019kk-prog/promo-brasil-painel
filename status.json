@@ -6,7 +6,7 @@
     "telegram": 0,
     "instagram": 0
   },
-  "ultimaRodada": "WhatsApp 15:05 (15/12, 10 de 10 enviadas); Telegram 21:00 (15/12, 48 postadas no dia); Instagram 12:00 (15/12, 1 reel). Busca de hoje as 03:00 monta a fila de 16/12.",
+  "ultimaRodada": "WhatsApp 15:05 (15/12, 10 de 10 enviadas); Telegram 21:00 (15/12, 48 postadas no dia); Instagram 12:00 (15/12, 1 reel). Busca de 16/12 em andamento, fila ainda nao fechada.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -67,6 +67,6 @@
       "instagram": 0
     }
   ],
-  "mensagem": "Operacao normal. Robo do WhatsApp conectado agora (reconectou as 02:29, apos cair as 00:31; conexao instavel durante a noite). A fila de hoje sera montada na busca das 03:00. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-16T02:30:37-03:00"
+  "mensagem": "Operacao normal, sem mudanca de configuracao. Robo do WhatsApp conectado agora (conexao instavel durante a noite, reconectou as 02:57). A fila de hoje ainda esta sendo montada pela busca das 03:00. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-16T04:29:33-03:00"
 }
