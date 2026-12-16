@@ -2,11 +2,11 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 10,
-    "telegram": 10,
+    "whatsapp": 20,
+    "telegram": 20,
     "instagram": 1
   },
-  "ultimaRodada": "WhatsApp 09:05 (16/12) enviada com atraso: 10 enviadas; rodada 12:05 com 10 aguardando (erro fetch failed); Telegram 09:00 (10 postadas); Instagram 12:00 (1 Reel).",
+  "ultimaRodada": "WhatsApp 12:05 (16/12) enviada com atraso: 10 enviadas (20 hoje); Telegram 12:00 (20 hoje); Instagram 12:00 (1 Reel).",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -62,11 +62,11 @@
     },
     {
       "data": "2026-12-16",
-      "whatsapp": 10,
-      "telegram": 10,
+      "whatsapp": 20,
+      "telegram": 20,
       "instagram": 1
     }
   ],
-  "mensagem": "Atencao: a rodada do WhatsApp das 12:05 esta falhando no envio (erro fetch failed) - 10 ofertas aguardando na fila, mesmo com o robo conectado. A rodada das 09:05 acabou enviando as 10 com atraso. Telegram postou 10 as 09:00, Instagram postou 1 Reel as 12:00 e a fila de hoje tem 70 produtos. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-16T12:29:49-03:00"
+  "mensagem": "Operacao normal: robo do WhatsApp conectado, rodadas de 09:05 e 12:05 enviadas com atraso (20 hoje), Telegram com 20 hoje, Instagram com 1 Reel e fila de hoje com 70 produtos. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-16T14:30:38-03:00"
 }
