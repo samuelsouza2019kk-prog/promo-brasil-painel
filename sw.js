@@ -2,7 +2,7 @@
 // abrir rápido e funcionar a tela mesmo com internet fraca. Os dados
 // (configuração e status) e o envio das alterações nunca passam pelo
 // cache: leitura e envio são sempre ao vivo.
-var CACHE = "promo-brasil-painel-v2";
+var CACHE = "promo-brasil-painel-v3";
 var SHELL = ["../", "../index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (event) {

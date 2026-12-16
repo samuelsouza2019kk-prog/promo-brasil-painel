@@ -64,6 +64,36 @@
     "limiteDiario": 1,
     "produtoManual": ""
   },
+  "facebook": {
+    "ativo": true,
+    "horarios": [
+      "09:30",
+      "13:00",
+      "17:00"
+    ],
+    "quantidade": 3,
+    "gruposTerceirosPorDia": 3,
+    "diasSemana": {
+      "seg": true,
+      "ter": true,
+      "qua": true,
+      "qui": true,
+      "sex": true,
+      "sab": true,
+      "dom": true
+    },
+    "limiteDiario": 0,
+    "postarPagina": true,
+    "postarGrupo": true,
+    "gruposTerceiros": true,
+    "convidarAmigos": true,
+    "chamadaWhatsappTelegram": true,
+    "estiloTerceiros": "bugado",
+    "pausaEntrePostsMin": 30,
+    "produtoManual": "",
+    "aprovarMembrosAuto": false,
+    "maxPostsGrupoTerceiroSemana": 3
+  },
   "busca": {
     "horario": "03:00",
     "tamanhoFila": 70,
