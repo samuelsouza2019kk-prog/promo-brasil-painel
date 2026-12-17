@@ -3,11 +3,11 @@
   "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 30,
-    "telegram": 40,
+    "telegram": 50,
     "instagram": 1,
     "facebook": 8
   },
-  "ultimaRodada": "Telegram 18:00 (16/12): 40 registradas hoje; WhatsApp 15:05: 10 enviadas (30 hoje); Facebook 17:00: 8 posts hoje (pagina/grupo + terceiros); Instagram 12:00 (1 Reel).",
+  "ultimaRodada": "Telegram 21:00 (16/12): 50 registradas hoje; WhatsApp 15:05: 10 enviadas (30 hoje); Facebook 17:00: 8 posts hoje (pagina/grupo + terceiros); Instagram 12:00 (1 Reel).",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -75,11 +75,11 @@
     {
       "data": "2026-12-16",
       "whatsapp": 30,
-      "telegram": 40,
+      "telegram": 50,
       "instagram": 1,
       "facebook": 8
     }
   ],
-  "mensagem": "Operacao normal: robo do WhatsApp conectado, WhatsApp com 30 ofertas hoje, Telegram com 40 registradas, Instagram com 1 Reel, Facebook com 8 posts e fila de hoje com 70 produtos. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-16T20:30:00-03:00"
+  "mensagem": "Operacao normal: robo do WhatsApp conectado, WhatsApp com 30 ofertas hoje, Telegram com 50 registradas, Instagram com 1 Reel, Facebook com 8 posts e fila de hoje com 70 produtos. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-16T22:30:00-03:00"
 }
