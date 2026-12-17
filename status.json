@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 0,
+  "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 0,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Ultima rodada em 16/12: Telegram 21:00 (50 registradas), WhatsApp 15:05 (30 no dia), Facebook 17:00 (8 posts), Instagram 12:00 (1 Reel). Busca da fila de hoje em andamento desde as 03:00.",
+  "ultimaRodada": "Ultima rodada em 16/12: Telegram 21:00 (50 registradas), WhatsApp 15:05 (30 no dia), Facebook 17:00 (8 posts), Instagram 12:00 (1 Reel). Fila de hoje pronta com 70 produtos.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 0
     }
   ],
-  "mensagem": "Operacao normal: robo do WhatsApp conectado, nenhuma mudanca de configuracao e a busca das 03:00 esta montando a fila de hoje. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-17T04:29:17-03:00"
+  "mensagem": "Operacao normal: robo do WhatsApp conectado, nenhuma mudanca de configuracao e fila de hoje pronta com 70 produtos. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-17T06:29:45-03:00"
 }
