@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 11,
+    "whatsapp": 21,
     "telegram": 0,
-    "instagram": 0,
-    "facebook": 4
+    "instagram": 1,
+    "facebook": 5
   },
-  "ultimaRodada": "WhatsApp 09:05: 9 ofertas enviadas (mais os avisos do Dia de Cupons); Facebook 09:30: 3 ofertas na página/grupo + 1 em grupo de terceiros. Fila de hoje com 70 ofertas.",
+  "ultimaRodada": "WhatsApp 12:05: 10 ofertas enviadas. Instagram 12:00: 1 Reel publicado (também na página do Facebook). Fila de hoje com 70 ofertas.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -74,12 +74,12 @@
     },
     {
       "data": "2026-12-18",
-      "whatsapp": 11,
+      "whatsapp": 21,
       "telegram": 0,
-      "instagram": 0,
-      "facebook": 4
+      "instagram": 1,
+      "facebook": 5
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração. Robô do WhatsApp conectado. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-18T10:29:22-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração. O robô do WhatsApp caiu às 12:15 e foi reconectado às 12:30. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-18T12:33:30-03:00"
 }
