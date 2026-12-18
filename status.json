@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 0,
+  "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 0,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Nenhuma rodada ainda hoje. A busca das 03:00 ainda esta montando a fila de hoje (70 ofertas). Ontem: WhatsApp 28, Telegram 38, Instagram 1 reel, Facebook 13.",
+  "ultimaRodada": "Nenhuma rodada ainda hoje. Fila de hoje pronta com 70 ofertas. Ontem: WhatsApp 28, Telegram 38, Instagram 1 reel, Facebook 13.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 0
     }
   ],
-  "mensagem": "Operacao normal, sem mudanca de configuracao. Robo do WhatsApp estava parado/desconectado desde 02:31 e foi religado as 04:30, reconectado. A busca das 03:00 segue montando a fila de hoje. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-18T04:31:46-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração. Robô do WhatsApp tinha caído de novo às 04:53 e foi religado às 06:29, reconectado. Fila de hoje pronta com 70 ofertas. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-18T06:30:42-03:00"
 }
