@@ -7,7 +7,7 @@
     "instagram": 1,
     "facebook": 5
   },
-  "ultimaRodada": "WhatsApp 12:05: 10 ofertas enviadas. Instagram 12:00: 1 Reel publicado (também na página do Facebook). Fila de hoje com 70 ofertas.",
+  "ultimaRodada": "WhatsApp 12:05: 10 ofertas enviadas. Instagram 12:00: 1 Reel publicado (também na página do Facebook). Facebook 09:30: 3 ofertas na página e no grupo. Fila de hoje com 70 ofertas.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 5
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração. O robô do WhatsApp caiu às 12:15 e foi reconectado às 12:30. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-18T12:33:30-03:00"
+  "mensagem": "Sem mudança de configuração. O robô do WhatsApp estava desconectado desde 12:35 e foi reconectado às 14:28, antes da rodada das 15:05. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-18T14:29:28-03:00"
 }
