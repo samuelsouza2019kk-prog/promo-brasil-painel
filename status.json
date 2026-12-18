@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 70,
+  "filaHoje": 0,
   "postadosHoje": {
-    "whatsapp": 28,
-    "telegram": 38,
-    "instagram": 1,
-    "facebook": 13
+    "whatsapp": 0,
+    "telegram": 0,
+    "instagram": 0,
+    "facebook": 0
   },
-  "ultimaRodada": "Hoje: WhatsApp 09:05 e 12:05 completas e 15:05 com 8 enviadas (28 no dia, conexao caiu durante a rodada e ja reconectou), Telegram 38 registradas hoje, Instagram 12:00 (1 reel), Facebook 09:30, reel 12:07, 13:00 e 17:00 (13 posts). Fila de hoje com 70 produtos.",
+  "ultimaRodada": "Nenhuma rodada ainda hoje (madrugada). Ontem: WhatsApp 28, Telegram 38, Instagram 1 reel, Facebook 13. A busca das 03:00 monta a fila de hoje.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -30,13 +30,6 @@
     "busca": "03:00"
   },
   "historico": [
-    {
-      "data": "2026-12-11",
-      "whatsapp": 60,
-      "telegram": 50,
-      "instagram": 1,
-      "facebook": 0
-    },
     {
       "data": "2026-12-12",
       "whatsapp": 60,
@@ -78,8 +71,15 @@
       "telegram": 38,
       "instagram": 1,
       "facebook": 13
+    },
+    {
+      "data": "2026-12-18",
+      "whatsapp": 0,
+      "telegram": 0,
+      "instagram": 0,
+      "facebook": 0
     }
   ],
-  "mensagem": "Operacao normal, sem mudanca de configuracao. Robo do WhatsApp conectado (houve quedas e reconexoes hoje). As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
-  "atualizadoEm": "2026-12-17T22:29:56-03:00"
+  "mensagem": "Operacao normal, sem mudanca de configuracao. Robo do WhatsApp conectado (foi religado nesta madrugada e reconectou). As 18 ofertas seguradas de 14/12 seguem aguardando sua decisao.",
+  "atualizadoEm": "2026-12-18T00:30:57-03:00"
 }
