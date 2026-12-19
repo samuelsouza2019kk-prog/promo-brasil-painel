@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 0,
-    "telegram": 0,
+    "whatsapp": 8,
+    "telegram": 10,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Hoje ainda sem rodadas; fila de hoje pronta com 70 ofertas. Ontem (18/12): WhatsApp 30 enviadas e Instagram 1 Reel.",
+  "ultimaRodada": "Telegram 09:00 com 10 ofertas. WhatsApp 09:05 caiu no meio (2 enviadas), robô reconectado às 10:29 e rodada concluída às 10:33 com 8 ofertas no total.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -68,18 +68,18 @@
     {
       "data": "2026-12-18",
       "whatsapp": 30,
-      "telegram": 0,
+      "telegram": 48,
       "instagram": 1,
       "facebook": 5
     },
     {
       "data": "2026-12-19",
-      "whatsapp": 0,
-      "telegram": 0,
+      "whatsapp": 8,
+      "telegram": 10,
       "instagram": 0,
       "facebook": 0
     }
   ],
-  "mensagem": "Sem mudança de configuração no painel. Fila de hoje pronta com 70 ofertas. O robô do WhatsApp estava parado e foi reconectado às 08:28, antes da rodada das 09:05. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo — desligue no app para a sincronização não religar. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-19T08:29:25-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu às 09:06 no meio da rodada, foi reconectado às 10:29 e concluiu a rodada com 8 ofertas. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo — desligue no app para a sincronização não religar. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-19T10:34:22-03:00"
 }
