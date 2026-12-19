@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 70,
+  "filaHoje": 0,
   "postadosHoje": {
-    "whatsapp": 30,
+    "whatsapp": 0,
     "telegram": 0,
-    "instagram": 1,
-    "facebook": 5
+    "instagram": 0,
+    "facebook": 0
   },
-  "ultimaRodada": "WhatsApp 15:05: 9 ofertas enviadas (concluída às 16:33 após reconexão). Instagram 12:00: 1 Reel publicado. Facebook pausado hoje a seu pedido.",
+  "ultimaRodada": "Ontem (18/12): WhatsApp 15:05 com 9 ofertas enviadas e Instagram 12:00 com 1 Reel. Hoje ainda sem rodadas; a busca das 03:00 monta a fila do dia.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -30,13 +30,6 @@
     "busca": "03:00"
   },
   "historico": [
-    {
-      "data": "2026-12-12",
-      "whatsapp": 60,
-      "telegram": 50,
-      "instagram": 1,
-      "facebook": 0
-    },
     {
       "data": "2026-12-13",
       "whatsapp": 48,
@@ -78,8 +71,15 @@
       "telegram": 0,
       "instagram": 1,
       "facebook": 5
+    },
+    {
+      "data": "2026-12-19",
+      "whatsapp": 0,
+      "telegram": 0,
+      "instagram": 0,
+      "facebook": 0
     }
   ],
-  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu de novo às 20:36 (erro 428), minutos depois da reconexão das 20:30, e foi reconectado às 22:29 nesta sincronização. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo — desligue no app para a sincronização não religar. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-18T22:30:59-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu às 22:33 (erro 428) e foi reconectado às 00:29 nesta sincronização. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo — desligue no app para a sincronização não religar. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-19T00:31:34-03:00"
 }
