@@ -3,11 +3,11 @@
   "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 28,
-    "telegram": 30,
+    "telegram": 40,
     "instagram": 1,
     "facebook": 1
   },
-  "ultimaRodada": "WhatsApp 15:05 concluída às 16:34 com 10 ofertas (28 no dia; 09:05 foram 8 e 12:05 foram 10). Telegram confirmado 09:00, 12:00 e 15:00 com 10 cada (30 no dia; rodada das 18:00 ainda sem confirmação no registro). Instagram 12:00 postado, com cross-post no Facebook.",
+  "ultimaRodada": "WhatsApp 15:05 concluída às 16:34 com 10 ofertas (28 no dia; 09:05 foram 8 e 12:05 foram 10). Telegram confirmado 09:00, 12:00, 15:00 e 18:00 com 10 cada (40 no dia; rodada das 21:00 ainda por confirmar). Instagram 12:00 postado, com cross-post no Facebook.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -75,11 +75,11 @@
     {
       "data": "2026-12-19",
       "whatsapp": 28,
-      "telegram": 30,
+      "telegram": 40,
       "instagram": 1,
       "facebook": 1
     }
   ],
-  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu de novo às 16:37 (428), foi reiniciado e reconectou às 18:29; nenhuma oferta estava pendente. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
-  "atualizadoEm": "2026-12-19T18:30:06-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu de novo às 18:31 (428) e estava sem processo; foi reiniciado e reconectou às 20:29, sem ofertas pendentes. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo. As 18 ofertas seguradas de 14/12 seguem aguardando sua decisão.",
+  "atualizadoEm": "2026-12-19T20:30:17-03:00"
 }
