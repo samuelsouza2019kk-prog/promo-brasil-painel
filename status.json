@@ -3,11 +3,11 @@
   "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 20,
-    "telegram": 9,
+    "telegram": 19,
     "instagram": 1,
     "facebook": 1
   },
-  "ultimaRodada": "Hoje: WhatsApp 09:05 e 12:05 completos (10/10 cada), Instagram 12:00 publicado com cross-post na Página do Facebook. Telegram registrado: 9 (rodada das 12:00 ainda não refletida no seen).",
+  "ultimaRodada": "Hoje: WhatsApp 09:05 e 12:05 completos (10/10 cada), Instagram 12:00 publicado com cross-post na Página do Facebook, Telegram 19 registrados (rodadas das 09:00 e 12:00). Robô do WhatsApp caiu (428) às 13:51 e foi recuperado às 14:29, antes da rodada das 15:05.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -75,11 +75,11 @@
     {
       "data": "2026-12-20",
       "whatsapp": 20,
-      "telegram": 9,
+      "telegram": 19,
       "instagram": 1,
       "facebook": 1
     }
   ],
-  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu (428) no fim da manhã, reconectou às 12:06 e completou a rodada das 12:05 (10/10 até 12:14), outbox vazio. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo; só o cross-post do Reel foi publicado.",
-  "atualizadoEm": "2026-12-20T12:30:55-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu (428) às 13:51, foi reiniciado e reconectou às 14:29, outbox vazio. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo; só o cross-post do Reel foi publicado.",
+  "atualizadoEm": "2026-12-20T14:30:31-03:00"
 }
