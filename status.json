@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 0,
-    "telegram": 0,
+    "whatsapp": 10,
+    "telegram": 9,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Dia novo, nenhuma rodada ainda. Ontem (19/12): Telegram 49, WhatsApp 28, Instagram 1 com cross-post no Facebook. Fila de hoje pronta com 70 ofertas.",
+  "ultimaRodada": "Hoje: Telegram 09:00 com 9 ofertas e WhatsApp 09:05 completo com 10/10 (retomado às 10:30 após queda do robô). Instagram às 12:00.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -74,12 +74,12 @@
     },
     {
       "data": "2026-12-20",
-      "whatsapp": 0,
-      "telegram": 0,
+      "whatsapp": 10,
+      "telegram": 9,
       "instagram": 0,
       "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. O robô do WhatsApp caiu às 06:31 (428) e foi reiniciado nesta sincronização, reconectando às 08:28, sem ofertas pendentes; há pré-checagem às 08:45 antes da rodada das 09:05. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
-  "atualizadoEm": "2026-12-20T08:29:05-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu às 09:06 (428) com 3/10 da rodada das 09:05 enviadas; foi reiniciado nesta sincronização às 10:30, reconectou e completou as 7 restantes até 10:35, outbox vazio. Há pré-checagem às 11:45 antes da rodada das 12:05. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
+  "atualizadoEm": "2026-12-20T10:35:57-03:00"
 }
