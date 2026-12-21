@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 2,
+    "whatsapp": 12,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Hoje (21/12): cupons Shopee enviados no WhatsApp às 08:22 e 08:26; rodadas de ofertas começam às 09:00 (Telegram) e 09:05 (WhatsApp), fila com 70 produtos. Ontem: WhatsApp 30, Telegram 49, Instagram 1 com cross-post no Facebook.",
+  "ultimaRodada": "Hoje (21/12): WhatsApp 09:05 completada com 10/10 ofertas (robô caiu no meio, reconectou às 10:29 e terminou a rodada), mais 2 mensagens de cupons de manhã. Fila de hoje com 70 produtos. Próximas: Telegram e Instagram às 12:00, WhatsApp às 12:05.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -74,12 +74,12 @@
     },
     {
       "data": "2026-12-21",
-      "whatsapp": 2,
+      "whatsapp": 12,
       "telegram": 0,
       "instagram": 0,
       "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp conectado, fila de hoje pronta. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
-  "atualizadoEm": "2026-12-21T08:29:26-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp conectado e rodada das 09:05 completada. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
+  "atualizadoEm": "2026-12-21T10:33:01-03:00"
 }
