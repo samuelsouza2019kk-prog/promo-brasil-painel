@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 0,
+  "filaHoje": 70,
   "postadosHoje": {
     "whatsapp": 0,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Ontem (20/12): WhatsApp 30, Telegram 49, Instagram 1 com cross-post no Facebook. Hoje a busca das 03:00 ainda está montando a fila; robô do WhatsApp reconectou às 04:29 após cair (428) às 02:31.",
+  "ultimaRodada": "Ontem (20/12): WhatsApp 30, Telegram 49, Instagram 1 com cross-post no Facebook. Hoje a fila está pronta com 70 produtos e as rodadas começam às 09:00 (Telegram) e 09:05 (WhatsApp); robô do WhatsApp reconectou às 06:28 após cair (428) às 05:29.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 0
     }
   ],
-  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu (428) às 02:31, foi reiniciado e reconectou às 04:29, outbox vazio. A busca das 03:00 ainda está montando a fila de hoje. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
-  "atualizadoEm": "2026-12-21T04:30:54-03:00"
+  "mensagem": "Sem mudança de configuração no painel. O robô do WhatsApp caiu (428) às 05:29, foi reiniciado e reconectou às 06:28, outbox vazio. A fila de hoje está pronta com 70 produtos. O Facebook segue pausado a seu pedido, embora ainda apareça ativo no aplicativo.",
+  "atualizadoEm": "2026-12-21T06:29:43-03:00"
 }
