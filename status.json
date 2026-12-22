@@ -1,13 +1,13 @@
 {
   "whatsappConectado": true,
-  "filaHoje": 70,
+  "filaHoje": 0,
   "postadosHoje": {
     "whatsapp": 0,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Madrugada de 22/12: nenhuma rodada ainda hoje. Ontem WhatsApp fechou 30/30 e o Reel das 12:00 saiu com cross-post no Facebook. Robô caiu às 22:30 (428) e reconectou às 00:28, outbox vazio. Próxima busca às 03:00.",
+  "ultimaRodada": "Madrugada de 22/12: nenhuma rodada ainda hoje. Ontem WhatsApp fechou 30/30 e o Reel das 12:00 saiu com cross-post no Facebook. Robô caiu às 00:30 (428) e reconectou às 02:28, outbox vazio. Busca das 03:00 ainda vai montar a fila de hoje.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp reconectou às 00:28 após queda às 22:30; nenhuma oferta pendente. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo.",
-  "atualizadoEm": "2026-12-22T00:29:06-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp reconectou às 02:28 após queda às 00:30; nenhuma oferta pendente. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo.",
+  "atualizadoEm": "2026-12-22T02:30:29-03:00"
 }
