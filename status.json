@@ -7,7 +7,7 @@
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "Manhã de 22/12: nenhuma rodada ainda hoje; fila de hoje pronta com 70 ofertas (busca das 03:00). Ontem WhatsApp fechou 30/30 e o Reel das 12:00 saiu com cross-post no Facebook. Robô conectado, outbox vazio; próximas rodadas WhatsApp 09:05 e Telegram 09:00.",
+  "ultimaRodada": "Manhã de 22/12: nenhuma rodada ainda hoje; fila de hoje pronta com 70 ofertas (busca das 03:00). Ontem WhatsApp fechou 30/30 e o Reel das 12:00 saiu com cross-post no Facebook. Robô conectado, outbox vazio; próximas rodadas Telegram 09:00 e WhatsApp 09:05.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -81,5 +81,5 @@
     }
   ],
   "mensagem": "Operação normal, sem mudança de configuração no painel. Fila de hoje pronta com 70 ofertas e robô do WhatsApp conectado, sem oferta pendente. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo.",
-  "atualizadoEm": "2026-12-22T06:29:29-03:00"
+  "atualizadoEm": "2026-12-22T08:29:21-03:00"
 }
