@@ -7,7 +7,7 @@
     "instagram": 1,
     "facebook": 1
   },
-  "ultimaRodada": "WhatsApp 12:05 concluiu 8/8 às 12:31 (retomou após queda/reconexão do robô às 12:28); Instagram 12:00 postou 1 Reel com cross-post no Facebook. Próximas: Telegram e WhatsApp às 15:00/15:05.",
+  "ultimaRodada": "WhatsApp 12:05 concluiu 8/8 às 12:31; robô caiu às 13:02 e reconectou às 14:28, outbox vazio. Próximas: Telegram 15:00 e WhatsApp 15:05.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 1
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp conectado e outbox vazio após a rodada das 12:05; o Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou 21–22/12.",
-  "atualizadoEm": "2026-12-22T12:32:11-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. Robô do WhatsApp reconectou às 14:28 após queda às 13:02 e está pronto para a rodada das 15:05; o Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou 21–22/12.",
+  "atualizadoEm": "2026-12-22T14:30:04-03:00"
 }
