@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 7,
+    "whatsapp": 17,
     "telegram": 0,
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "WhatsApp 09:05 de hoje enviou 7 ofertas confirmadas (2 às 09:05–09:06, queda 428, restantes 09:54–09:57), outbox vazio; robô reconectou às 10:28.",
+  "ultimaRodada": "WhatsApp 12:05 de hoje enviou 10 ofertas confirmadas (8 às 12:06–12:10, queda 428, restantes às 12:28–12:29), outbox vazio; robô conectado.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -74,12 +74,12 @@
     },
     {
       "data": "2026-12-23",
-      "whatsapp": 7,
+      "whatsapp": 17,
       "telegram": 0,
       "instagram": 0,
       "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. A rodada do WhatsApp das 09:05 enviou 7 ofertas confirmadas (o robô caiu com erro 428 no meio e retomou às 09:54; reconectou de novo às 10:28) e a fila de hoje tem 70 produtos. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou desde 21/12.",
-  "atualizadoEm": "2026-12-23T10:29:15-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. Hoje: WhatsApp 17 ofertas confirmadas (7 na rodada das 09:05 e 10 na das 12:05, ambas retomadas após quedas 428 do robô, agora conectado) e fila de 70 produtos. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou desde 20/12.",
+  "atualizadoEm": "2026-12-23T12:30:00-03:00"
 }
