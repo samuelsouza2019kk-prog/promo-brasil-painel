@@ -2,12 +2,12 @@
   "whatsappConectado": true,
   "filaHoje": 70,
   "postadosHoje": {
-    "whatsapp": 26,
+    "whatsapp": 0,
     "telegram": 0,
-    "instagram": 1,
-    "facebook": 1
+    "instagram": 0,
+    "facebook": 0
   },
-  "ultimaRodada": "WhatsApp 15:05 concluiu 8/8 às 16:29, total de hoje 26, outbox vazio; robô reconectou às 22:28 após quedas à noite. Próxima busca às 03:00.",
+  "ultimaRodada": "WhatsApp 15:05 de 22/12 concluiu 8/8 às 16:29 (total 26 no dia), outbox vazio; robô reconectou às 00:28 após quedas à noite. Próxima busca às 03:00.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -30,13 +30,6 @@
     "busca": "03:00"
   },
   "historico": [
-    {
-      "data": "2026-12-16",
-      "whatsapp": 30,
-      "telegram": 50,
-      "instagram": 1,
-      "facebook": 8
-    },
     {
       "data": "2026-12-17",
       "whatsapp": 28,
@@ -78,8 +71,15 @@
       "telegram": 0,
       "instagram": 1,
       "facebook": 1
+    },
+    {
+      "data": "2026-12-23",
+      "whatsapp": 0,
+      "telegram": 0,
+      "instagram": 0,
+      "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. O robô do WhatsApp está conectado (reconectou às 22:28 após quedas à noite) e o Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou 21–22/12.",
-  "atualizadoEm": "2026-12-22T22:29:44-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. O robô do WhatsApp está conectado (reconectou às 00:28 após quedas à noite) e o Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou 21–22/12.",
+  "atualizadoEm": "2026-12-23T00:29:33-03:00"
 }
