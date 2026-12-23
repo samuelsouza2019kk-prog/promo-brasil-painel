@@ -7,7 +7,7 @@
     "instagram": 0,
     "facebook": 0
   },
-  "ultimaRodada": "WhatsApp 12:05 de hoje enviou 10 ofertas confirmadas (8 às 12:06–12:10, queda 428, restantes às 12:28–12:29), outbox vazio; robô conectado.",
+  "ultimaRodada": "WhatsApp 12:05 de hoje enviou 10 ofertas confirmadas (retomada após queda 428, restantes às 12:28–12:29), outbox vazio; robô conectado. Próxima rodada às 15:05.",
   "proximosHorarios": {
     "whatsapp": [
       "09:05",
@@ -80,6 +80,6 @@
       "facebook": 0
     }
   ],
-  "mensagem": "Operação normal, sem mudança de configuração no painel. Hoje: WhatsApp 17 ofertas confirmadas (7 na rodada das 09:05 e 10 na das 12:05, ambas retomadas após quedas 428 do robô, agora conectado) e fila de 70 produtos. O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram no painel pode estar abaixo do real: o registro local ainda não sincronizou desde 20/12.",
-  "atualizadoEm": "2026-12-23T12:30:00-03:00"
+  "mensagem": "Operação normal, sem mudança de configuração no painel. Hoje: WhatsApp 17 ofertas confirmadas (7 às 09:05 e 10 às 12:05, retomadas após quedas 428; robô conectado) e fila de 70 produtos. Instagram sem Reel hoje (limite de vídeo de IA esgotado). O Facebook segue pausado a seu pedido (só o cross-post do Reel), embora ainda apareça ativo no aplicativo. A contagem do Telegram pode estar abaixo do real: o registro local não sincroniza desde 20/12.",
+  "atualizadoEm": "2026-12-23T14:30:00-03:00"
 }
